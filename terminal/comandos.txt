@@ -1,0 +1,4 @@
+cd = entra em uma pasta 
+cd .. = volta uma pasta 
+dir = lista arquivos e pastas 
+mkdir = cria pasta 
